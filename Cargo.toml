@@ -69,7 +69,7 @@ enum_dispatch = "0.3"
 env_logger = "0.11.3"
 futures = "0.3.30"
 futures-util = "0.3.31"
-getrandom = { version = "0.3.3", default-features = false }
+getrandom = { version = "0.4.0", default-features = false }
 global-constants = { package = "global-constants", path = "apps/yral-common/global-constants" }
 gloo = "0.11.0"
 gloo-utils = "0.2.0"

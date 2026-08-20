@@ -34,7 +34,7 @@ ciborium = "0.2.2"
 crc32fast = "1.4.0"
 enum_dispatch = { workspace = true }
 futures-util.workspace = true
-getrandom = "0.2.15"
+getrandom = "0.4.0"
 k256 = { workspace = true, default-features = false }
 log.workspace = true
 num-bigint = { workspace = true }
